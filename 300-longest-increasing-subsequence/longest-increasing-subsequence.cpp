@@ -16,6 +16,7 @@ public:
             return 0;
         }
         //imp line check is ans exist already or not
+        //we are adding +1 to prev to make it valid index
         if(dp[curr][prev+1]!=-1){
             return dp[curr][prev+1];
         }
